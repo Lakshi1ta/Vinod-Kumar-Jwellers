@@ -11,12 +11,12 @@ const Tile = ({ title, img, to, className = '' }) => (
 export default function Hero({ shop }) {
   return (
     <>
-      <section className="relative bg-deep text-ivory md:min-h-[520px]">
-        <div className="relative h-80 md:absolute md:inset-y-0 md:right-0 md:h-auto md:w-3/5">
-          <img src="/hero.jpg" alt="Bride wearing traditional gold jewellery" className="h-full w-full object-cover object-center " />
+      <section className="relative flex min-h-screen flex-col bg-deep text-ivory md:block">
+        <div className="relative min-h-80 flex-1 md:absolute md:inset-y-0 md:right-0 md:h-auto md:w-3/5">
+          <img src="/hero.jpg" alt="Bride wearing traditional gold jewellery" className="absolute inset-0 h-full w-full object-cover " />
           <div className="absolute inset-0 hidden bg-linear-to-r from-deep to-transparent to-40% md:block" />
         </div>
-        <div className="wrap relative py-10 md:flex md:min-h-[520px] md:items-center">
+        <div className="wrap relative py-10 md:flex md:min-h-screen md:items-center">
           <div className="max-w-md">
             <h1 className="text-5xl leading-tight">Heritage Gold For Generations</h1>
             <p className="mt-3 text-xl text-gold">Handcrafted 22-Karat BIS Hallmarked Indian Gold Jewellery</p>

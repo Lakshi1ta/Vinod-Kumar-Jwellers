@@ -6,8 +6,8 @@ export function Navbar({ shop }) {
   const [open, setOpen] = useState(false)
   return (
     <header className="sticky top-0 z-10 bg-deep text-ivory">
-      <p className="bg-gold px-3 py-1 text-center text-xs text-deep">100% BIS Hallmarked 22K Gold. Insured shipping across India.</p>
-      <nav className="wrap flex flex-wrap items-center gap-x-3 py-3">
+     
+      <nav className="wrap flex flex-wrap items-center gap-x-3 py-5">
         <a href="#/" onClick={() => setOpen(false)} className="min-w-0 flex-1 font-serif text-base text-gold sm:text-xl md:flex-none">Vinod Kumar Jewellers</a>
         <div id="menu" className={`${open ? 'flex' : 'hidden'} order-last w-full flex-col pt-2 text-sm md:order-none md:ml-auto md:mr-6 md:flex md:w-auto md:flex-row md:gap-5 md:pt-0`}>
           {links.map(([t, to]) => <a key={t} href={`#/${to}`} onClick={() => setOpen(false)} className="border-t border-ivory/10 py-3 hover:text-gold md:border-0 md:py-0">{t}</a>)}
