@@ -5,8 +5,7 @@ const links = [['Gold','designs/Gold Jewellery'],['New Designs','designs'],['Cus
 export function Navbar({ shop }) {
   const [open, setOpen] = useState(false)
   return (
-  <header className="sticky top-0 z-10 border-b border-gold/70 bg-deep/90 text-ivory backdrop-blur-md">
-     
+ <header className="sticky top-0 z-10 border-b border-gold/40 bg-deep text-ivory">
       <nav className="wrap flex flex-wrap items-center gap-x-3 py-5">
         <a href="#/" onClick={() => setOpen(false)} className="min-w-0 flex-1 font-serif text-base text-gold sm:text-xl md:flex-none">Vinod Kumar Jewellers</a>
         <div id="menu" className={`${open ? 'flex' : 'hidden'} order-last w-full flex-col pt-2 text-sm md:order-none md:ml-auto md:mr-6 md:flex md:w-auto md:flex-row md:gap-5 md:pt-0`}>
